@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: clamp(12px, 0.82vw, 17px);
+}
+
+body {
+  min-width: 320px;
+}
